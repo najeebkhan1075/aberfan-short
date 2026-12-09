@@ -1,0 +1,1097 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.094
+ },
+ {
+  "word": "mountain",
+  "start": 0.128,
+  "end": 0.549
+ },
+ {
+  "word": "of",
+  "start": 0.583,
+  "end": 0.724
+ },
+ {
+  "word": "coal",
+  "start": 0.758,
+  "end": 0.992
+ },
+ {
+  "word": "waste",
+  "start": 1.026,
+  "end": 1.308
+ },
+ {
+  "word": "slid",
+  "start": 1.342,
+  "end": 1.576
+ },
+ {
+  "word": "onto",
+  "start": 1.611,
+  "end": 1.845
+ },
+ {
+  "word": "a",
+  "start": 1.879,
+  "end": 1.972
+ },
+ {
+  "word": "Welsh",
+  "start": 2.007,
+  "end": 2.288
+ },
+ {
+  "word": "school.",
+  "start": 2.322,
+  "end": 2.696
+ },
+ {
+  "word": "One",
+  "start": 2.696,
+  "end": 2.833
+ },
+ {
+  "word": "hundred",
+  "start": 2.867,
+  "end": 3.138
+ },
+ {
+  "word": "and",
+  "start": 3.172,
+  "end": 3.308
+ },
+ {
+  "word": "forty-four",
+  "start": 3.342,
+  "end": 3.716
+ },
+ {
+  "word": "people",
+  "start": 3.75,
+  "end": 3.988
+ },
+ {
+  "word": "never",
+  "start": 4.022,
+  "end": 4.226
+ },
+ {
+  "word": "came",
+  "start": 4.26,
+  "end": 4.43
+ },
+ {
+  "word": "home.",
+  "start": 4.464,
+  "end": 4.668
+ },
+ {
+  "word": "On",
+  "start": 5.165,
+  "end": 5.284
+ },
+ {
+  "word": "the",
+  "start": 5.322,
+  "end": 5.48
+ },
+ {
+  "word": "twenty-first",
+  "start": 5.517,
+  "end": 6.034
+ },
+ {
+  "word": "of",
+  "start": 6.071,
+  "end": 6.19
+ },
+ {
+  "word": "October,",
+  "start": 6.227,
+  "end": 6.585
+ },
+ {
+  "word": "nineteen",
+  "start": 6.622,
+  "end": 6.98
+ },
+ {
+  "word": "sixty-six,",
+  "start": 7.017,
+  "end": 7.455
+ },
+ {
+  "word": "Aberfan",
+  "start": 7.492,
+  "end": 7.809
+ },
+ {
+  "word": "was",
+  "start": 7.846,
+  "end": 8.006
+ },
+ {
+  "word": "a",
+  "start": 8.043,
+  "end": 8.122
+ },
+ {
+  "word": "mining",
+  "start": 8.159,
+  "end": 8.438
+ },
+ {
+  "word": "village",
+  "start": 8.475,
+  "end": 8.793
+ },
+ {
+  "word": "below",
+  "start": 8.83,
+  "end": 9.069
+ },
+ {
+  "word": "Merthyr",
+  "start": 9.106,
+  "end": 9.424
+ },
+ {
+  "word": "Mountain.",
+  "start": 9.461,
+  "end": 9.858
+ },
+ {
+  "word": "Pantglas",
+  "start": 10.1,
+  "end": 10.44
+ },
+ {
+  "word": "Junior",
+  "start": 10.475,
+  "end": 10.738
+ },
+ {
+  "word": "School",
+  "start": 10.773,
+  "end": 11.037
+ },
+ {
+  "word": "had",
+  "start": 11.072,
+  "end": 11.222
+ },
+ {
+  "word": "just",
+  "start": 11.257,
+  "end": 11.445
+ },
+ {
+  "word": "begun",
+  "start": 11.48,
+  "end": 11.707
+ },
+ {
+  "word": "its",
+  "start": 11.742,
+  "end": 11.892
+ },
+ {
+  "word": "last",
+  "start": 11.927,
+  "end": 12.116
+ },
+ {
+  "word": "day",
+  "start": 12.15,
+  "end": 12.302
+ },
+ {
+  "word": "before",
+  "start": 12.336,
+  "end": 12.6
+ },
+ {
+  "word": "half-term.",
+  "start": 12.634,
+  "end": 13.049
+ },
+ {
+  "word": "For",
+  "start": 13.452,
+  "end": 13.626
+ },
+ {
+  "word": "years,",
+  "start": 13.664,
+  "end": 13.967
+ },
+ {
+  "word": "Merthyr",
+  "start": 14.005,
+  "end": 14.351
+ },
+ {
+  "word": "Vale",
+  "start": 14.389,
+  "end": 14.606
+ },
+ {
+  "word": "Colliery",
+  "start": 14.644,
+  "end": 15.033
+ },
+ {
+  "word": "piled",
+  "start": 15.071,
+  "end": 15.331
+ },
+ {
+  "word": "rock",
+  "start": 15.369,
+  "end": 15.586
+ },
+ {
+  "word": "and",
+  "start": 15.624,
+  "end": 15.797
+ },
+ {
+  "word": "shale",
+  "start": 15.835,
+  "end": 16.094
+ },
+ {
+  "word": "in",
+  "start": 16.132,
+  "end": 16.262
+ },
+ {
+  "word": "seven",
+  "start": 16.3,
+  "end": 16.56
+ },
+ {
+  "word": "spoil",
+  "start": 16.598,
+  "end": 16.857
+ },
+ {
+  "word": "tips",
+  "start": 16.895,
+  "end": 17.112
+ },
+ {
+  "word": "above",
+  "start": 17.15,
+  "end": 17.41
+ },
+ {
+  "word": "the",
+  "start": 17.448,
+  "end": 17.621
+ },
+ {
+  "word": "village.",
+  "start": 17.659,
+  "end": 18.049
+ },
+ {
+  "word": "Tip",
+  "start": 18.454,
+  "end": 18.602
+ },
+ {
+  "word": "Number",
+  "start": 18.639,
+  "end": 18.899
+ },
+ {
+  "word": "Seven",
+  "start": 18.936,
+  "end": 19.159
+ },
+ {
+  "word": "stood",
+  "start": 19.196,
+  "end": 19.419
+ },
+ {
+  "word": "over",
+  "start": 19.456,
+  "end": 19.641
+ },
+ {
+  "word": "natural",
+  "start": 19.678,
+  "end": 19.975
+ },
+ {
+  "word": "springs,",
+  "start": 20.012,
+  "end": 20.347
+ },
+ {
+  "word": "despite",
+  "start": 20.383,
+  "end": 20.681
+ },
+ {
+  "word": "warnings",
+  "start": 20.718,
+  "end": 21.052
+ },
+ {
+  "word": "and",
+  "start": 21.089,
+  "end": 21.237
+ },
+ {
+  "word": "a",
+  "start": 21.274,
+  "end": 21.348
+ },
+ {
+  "word": "mothers'",
+  "start": 21.385,
+  "end": 21.72
+ },
+ {
+  "word": "petition",
+  "start": 21.756,
+  "end": 22.091
+ },
+ {
+  "word": "the",
+  "start": 22.128,
+  "end": 22.277
+ },
+ {
+  "word": "year",
+  "start": 22.314,
+  "end": 22.499
+ },
+ {
+  "word": "before.",
+  "start": 22.536,
+  "end": 22.833
+ },
+ {
+  "word": "Three",
+  "start": 23.2,
+  "end": 23.427
+ },
+ {
+  "word": "weeks",
+  "start": 23.464,
+  "end": 23.689
+ },
+ {
+  "word": "of",
+  "start": 23.726,
+  "end": 23.84
+ },
+ {
+  "word": "heavy",
+  "start": 23.877,
+  "end": 24.102
+ },
+ {
+  "word": "rain",
+  "start": 24.139,
+  "end": 24.328
+ },
+ {
+  "word": "soaked",
+  "start": 24.365,
+  "end": 24.63
+ },
+ {
+  "word": "the",
+  "start": 24.667,
+  "end": 24.817
+ },
+ {
+  "word": "loose",
+  "start": 24.854,
+  "end": 25.08
+ },
+ {
+  "word": "waste,",
+  "start": 25.117,
+  "end": 25.381
+ },
+ {
+  "word": "like",
+  "start": 25.418,
+  "end": 25.607
+ },
+ {
+  "word": "water",
+  "start": 25.644,
+  "end": 25.87
+ },
+ {
+  "word": "filling",
+  "start": 25.907,
+  "end": 26.209
+ },
+ {
+  "word": "a",
+  "start": 26.246,
+  "end": 26.321
+ },
+ {
+  "word": "sandcastle",
+  "start": 26.358,
+  "end": 26.773
+ },
+ {
+  "word": "until",
+  "start": 26.81,
+  "end": 27.036
+ },
+ {
+  "word": "its",
+  "start": 27.073,
+  "end": 27.224
+ },
+ {
+  "word": "walls",
+  "start": 27.261,
+  "end": 27.487
+ },
+ {
+  "word": "give",
+  "start": 27.524,
+  "end": 27.712
+ },
+ {
+  "word": "way.",
+  "start": 27.749,
+  "end": 27.938
+ },
+ {
+  "word": "That",
+  "start": 28.379,
+  "end": 28.589
+ },
+ {
+  "word": "morning,",
+  "start": 28.63,
+  "end": 29.006
+ },
+ {
+  "word": "part",
+  "start": 29.047,
+  "end": 29.256
+ },
+ {
+  "word": "of",
+  "start": 29.298,
+  "end": 29.423
+ },
+ {
+  "word": "the",
+  "start": 29.464,
+  "end": 29.631
+ },
+ {
+  "word": "tip",
+  "start": 29.672,
+  "end": 29.84
+ },
+ {
+  "word": "sank,",
+  "start": 29.881,
+  "end": 30.133
+ },
+ {
+  "word": "turned",
+  "start": 30.174,
+  "end": 30.466
+ },
+ {
+  "word": "to",
+  "start": 30.507,
+  "end": 30.633
+ },
+ {
+  "word": "slurry,",
+  "start": 30.675,
+  "end": 31.009
+ },
+ {
+  "word": "and",
+  "start": 31.05,
+  "end": 31.218
+ },
+ {
+  "word": "raced",
+  "start": 31.259,
+  "end": 31.51
+ },
+ {
+  "word": "downhill",
+  "start": 31.551,
+  "end": 31.927
+ },
+ {
+  "word": "through",
+  "start": 31.968,
+  "end": 32.302
+ },
+ {
+  "word": "fog",
+  "start": 32.344,
+  "end": 32.512
+ },
+ {
+  "word": "toward",
+  "start": 32.553,
+  "end": 32.845
+ },
+ {
+  "word": "Moy",
+  "start": 32.887,
+  "end": 33.054
+ },
+ {
+  "word": "Road.",
+  "start": 33.095,
+  "end": 33.346
+ },
+ {
+  "word": "It",
+  "start": 33.69,
+  "end": 33.808
+ },
+ {
+  "word": "struck",
+  "start": 33.84,
+  "end": 34.117
+ },
+ {
+  "word": "the",
+  "start": 34.149,
+  "end": 34.307
+ },
+ {
+  "word": "school",
+  "start": 34.338,
+  "end": 34.615
+ },
+ {
+  "word": "and",
+  "start": 34.646,
+  "end": 34.804
+ },
+ {
+  "word": "nearby",
+  "start": 34.836,
+  "end": 35.112
+ },
+ {
+  "word": "houses.",
+  "start": 35.144,
+  "end": 35.46
+ },
+ {
+  "word": "One",
+  "start": 35.714,
+  "end": 35.866
+ },
+ {
+  "word": "hundred",
+  "start": 35.901,
+  "end": 36.205
+ },
+ {
+  "word": "and",
+  "start": 36.24,
+  "end": 36.392
+ },
+ {
+  "word": "sixteen",
+  "start": 36.427,
+  "end": 36.731
+ },
+ {
+  "word": "children",
+  "start": 36.767,
+  "end": 37.109
+ },
+ {
+  "word": "and",
+  "start": 37.144,
+  "end": 37.296
+ },
+ {
+  "word": "twenty-eight",
+  "start": 37.332,
+  "end": 37.825
+ },
+ {
+  "word": "adults",
+  "start": 37.86,
+  "end": 38.127
+ },
+ {
+  "word": "died;",
+  "start": 38.162,
+  "end": 38.389
+ },
+ {
+  "word": "five",
+  "start": 38.425,
+  "end": 38.615
+ },
+ {
+  "word": "were",
+  "start": 38.65,
+  "end": 38.84
+ },
+ {
+  "word": "teachers.",
+  "start": 38.875,
+  "end": 39.255
+ },
+ {
+  "word": "No",
+  "start": 39.684,
+  "end": 39.809
+ },
+ {
+  "word": "joke",
+  "start": 39.836,
+  "end": 40.043
+ },
+ {
+  "word": "belongs",
+  "start": 40.071,
+  "end": 40.402
+ },
+ {
+  "word": "here.",
+  "start": 40.43,
+  "end": 40.678
+ },
+ {
+  "word": "Families",
+  "start": 41.044,
+  "end": 41.409
+ },
+ {
+  "word": "and",
+  "start": 41.444,
+  "end": 41.606
+ },
+ {
+  "word": "rescuers",
+  "start": 41.642,
+  "end": 42.006
+ },
+ {
+  "word": "dug",
+  "start": 42.042,
+  "end": 42.204
+ },
+ {
+  "word": "by",
+  "start": 42.239,
+  "end": 42.361
+ },
+ {
+  "word": "hand,",
+  "start": 42.397,
+  "end": 42.639
+ },
+ {
+  "word": "hoping",
+  "start": 42.675,
+  "end": 42.958
+ },
+ {
+  "word": "against",
+  "start": 42.993,
+  "end": 43.318
+ },
+ {
+  "word": "hope,",
+  "start": 43.354,
+  "end": 43.597
+ },
+ {
+  "word": "while",
+  "start": 43.632,
+  "end": 43.875
+ },
+ {
+  "word": "the",
+  "start": 43.91,
+  "end": 44.072
+ },
+ {
+  "word": "village",
+  "start": 44.108,
+  "end": 44.432
+ },
+ {
+  "word": "waited.",
+  "start": 44.467,
+  "end": 44.792
+ },
+ {
+  "word": "A",
+  "start": 45.16,
+  "end": 45.247
+ },
+ {
+  "word": "tribunal",
+  "start": 45.287,
+  "end": 45.681
+ },
+ {
+  "word": "blamed",
+  "start": 45.721,
+  "end": 46.028
+ },
+ {
+  "word": "the",
+  "start": 46.067,
+  "end": 46.242
+ },
+ {
+  "word": "National",
+  "start": 46.282,
+  "end": 46.677
+ },
+ {
+  "word": "Coal",
+  "start": 46.717,
+  "end": 46.936
+ },
+ {
+  "word": "Board",
+  "start": 46.975,
+  "end": 47.238
+ },
+ {
+  "word": "for",
+  "start": 47.277,
+  "end": 47.453
+ },
+ {
+  "word": "extreme",
+  "start": 47.492,
+  "end": 47.843
+ },
+ {
+  "word": "negligence:",
+  "start": 47.882,
+  "end": 48.409
+ },
+ {
+  "word": "a",
+  "start": 48.449,
+  "end": 48.536
+ },
+ {
+  "word": "terrifying",
+  "start": 48.576,
+  "end": 49.058
+ },
+ {
+  "word": "tale",
+  "start": 49.098,
+  "end": 49.316
+ },
+ {
+  "word": "of",
+  "start": 49.356,
+  "end": 49.488
+ },
+ {
+  "word": "bungling",
+  "start": 49.527,
+  "end": 49.922
+ },
+ {
+  "word": "ineptitude.",
+  "start": 49.961,
+  "end": 50.487
+ },
+ {
+  "word": "After",
+  "start": 50.919,
+  "end": 51.141
+ },
+ {
+  "word": "a",
+  "start": 51.177,
+  "end": 51.252
+ },
+ {
+  "word": "long",
+  "start": 51.288,
+  "end": 51.472
+ },
+ {
+  "word": "fight,",
+  "start": 51.508,
+  "end": 51.767
+ },
+ {
+  "word": "the",
+  "start": 51.804,
+  "end": 51.951
+ },
+ {
+  "word": "remaining",
+  "start": 51.988,
+  "end": 52.357
+ },
+ {
+  "word": "tips",
+  "start": 52.394,
+  "end": 52.579
+ },
+ {
+  "word": "were",
+  "start": 52.615,
+  "end": 52.8
+ },
+ {
+  "word": "removed,",
+  "start": 52.836,
+  "end": 53.169
+ },
+ {
+  "word": "and",
+  "start": 53.205,
+  "end": 53.353
+ },
+ {
+  "word": "new",
+  "start": 53.389,
+  "end": 53.537
+ },
+ {
+  "word": "law",
+  "start": 53.573,
+  "end": 53.721
+ },
+ {
+  "word": "required",
+  "start": 53.757,
+  "end": 54.091
+ },
+ {
+  "word": "spoil",
+  "start": 54.127,
+  "end": 54.348
+ },
+ {
+  "word": "tips",
+  "start": 54.384,
+  "end": 54.569
+ },
+ {
+  "word": "to",
+  "start": 54.605,
+  "end": 54.717
+ },
+ {
+  "word": "be",
+  "start": 54.753,
+  "end": 54.864
+ },
+ {
+  "word": "inspected.",
+  "start": 54.9,
+  "end": 55.307
+ },
+ {
+  "word": "Today,",
+  "start": 55.699,
+  "end": 55.967
+ },
+ {
+  "word": "a",
+  "start": 56.005,
+  "end": 56.082
+ },
+ {
+  "word": "memorial",
+  "start": 56.12,
+  "end": 56.465
+ },
+ {
+  "word": "garden",
+  "start": 56.503,
+  "end": 56.773
+ },
+ {
+  "word": "stands",
+  "start": 56.811,
+  "end": 57.08
+ },
+ {
+  "word": "where",
+  "start": 57.118,
+  "end": 57.348
+ },
+ {
+  "word": "the",
+  "start": 57.386,
+  "end": 57.539
+ },
+ {
+  "word": "school",
+  "start": 57.577,
+  "end": 57.846
+ },
+ {
+  "word": "stood,",
+  "start": 57.884,
+  "end": 58.152
+ },
+ {
+  "word": "with",
+  "start": 58.19,
+  "end": 58.382
+ },
+ {
+  "word": "flowers,",
+  "start": 58.42,
+  "end": 58.767
+ },
+ {
+  "word": "quiet",
+  "start": 58.805,
+  "end": 59.035
+ },
+ {
+  "word": "paths,",
+  "start": 59.073,
+  "end": 59.341
+ },
+ {
+  "word": "and",
+  "start": 59.379,
+  "end": 59.533
+ },
+ {
+  "word": "one",
+  "start": 59.571,
+  "end": 59.724
+ },
+ {
+  "word": "hundred",
+  "start": 59.762,
+  "end": 60.069
+ },
+ {
+  "word": "and",
+  "start": 60.107,
+  "end": 60.261
+ },
+ {
+  "word": "forty-four",
+  "start": 60.299,
+  "end": 60.722
+ },
+ {
+  "word": "names",
+  "start": 60.76,
+  "end": 60.99
+ },
+ {
+  "word": "remembered.",
+  "start": 61.028,
+  "end": 61.489
+ },
+ {
+  "word": "Aberfan's",
+  "start": 61.938,
+  "end": 62.411
+ },
+ {
+  "word": "lesson",
+  "start": 62.449,
+  "end": 62.78
+ },
+ {
+  "word": "is",
+  "start": 62.818,
+  "end": 62.959
+ },
+ {
+  "word": "simple",
+  "start": 62.998,
+  "end": 63.329
+ },
+ {
+  "word": "and",
+  "start": 63.368,
+  "end": 63.557
+ },
+ {
+  "word": "solemn:",
+  "start": 63.595,
+  "end": 63.973
+ },
+ {
+  "word": "warnings",
+  "start": 64.012,
+  "end": 64.437
+ },
+ {
+  "word": "must",
+  "start": 64.475,
+  "end": 64.711
+ },
+ {
+  "word": "be",
+  "start": 64.749,
+  "end": 64.892
+ },
+ {
+  "word": "heard",
+  "start": 64.93,
+  "end": 65.214
+ },
+ {
+  "word": "before",
+  "start": 65.252,
+  "end": 65.582
+ },
+ {
+  "word": "a",
+  "start": 65.621,
+  "end": 65.715
+ },
+ {
+  "word": "hill",
+  "start": 65.754,
+  "end": 65.99
+ },
+ {
+  "word": "begins",
+  "start": 66.029,
+  "end": 66.359
+ },
+ {
+  "word": "to",
+  "start": 66.398,
+  "end": 66.539
+ },
+ {
+  "word": "move.",
+  "start": 66.577,
+  "end": 66.861
+ }
+]

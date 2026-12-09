@@ -1,0 +1,119 @@
+{
+ "full_duration": 66.86125,
+ "sentence_sum_raw": 69.809375,
+ "scale": 0.9577689243027888,
+ "sentences": [
+  {
+   "sentence": "A mountain of coal waste slid onto a Welsh school.",
+   "start": 0.0,
+   "end": 2.696,
+   "duration": 2.696,
+   "words": 10
+  },
+  {
+   "sentence": "One hundred and forty-four people never came home.",
+   "start": 2.696,
+   "end": 4.668,
+   "duration": 1.972,
+   "words": 8
+  },
+  {
+   "sentence": "On the twenty-first of October, nineteen sixty-six, Aberfan was a mining village below Merthyr Mountain.",
+   "start": 5.165,
+   "end": 9.858,
+   "duration": 4.693,
+   "words": 15
+  },
+  {
+   "sentence": "Pantglas Junior School had just begun its last day before half-term.",
+   "start": 10.1,
+   "end": 13.049,
+   "duration": 2.949,
+   "words": 11
+  },
+  {
+   "sentence": "For years, Merthyr Vale Colliery piled rock and shale in seven spoil tips above the village.",
+   "start": 13.452,
+   "end": 18.049,
+   "duration": 4.597,
+   "words": 16
+  },
+  {
+   "sentence": "Tip Number Seven stood over natural springs, despite warnings and a mothers' petition the year before.",
+   "start": 18.454,
+   "end": 22.833,
+   "duration": 4.379,
+   "words": 16
+  },
+  {
+   "sentence": "Three weeks of heavy rain soaked the loose waste, like water filling a sandcastle until its walls give way.",
+   "start": 23.2,
+   "end": 27.938,
+   "duration": 4.738,
+   "words": 19
+  },
+  {
+   "sentence": "That morning, part of the tip sank, turned to slurry, and raced downhill through fog toward Moy Road.",
+   "start": 28.379,
+   "end": 33.346,
+   "duration": 4.967,
+   "words": 18
+  },
+  {
+   "sentence": "It struck the school and nearby houses.",
+   "start": 33.69,
+   "end": 35.46,
+   "duration": 1.77,
+   "words": 7
+  },
+  {
+   "sentence": "One hundred and sixteen children and twenty-eight adults died; five were teachers.",
+   "start": 35.714,
+   "end": 39.255,
+   "duration": 3.541,
+   "words": 12
+  },
+  {
+   "sentence": "No joke belongs here.",
+   "start": 39.684,
+   "end": 40.678,
+   "duration": 0.994,
+   "words": 4
+  },
+  {
+   "sentence": "Families and rescuers dug by hand, hoping against hope, while the village waited.",
+   "start": 41.044,
+   "end": 44.792,
+   "duration": 3.748,
+   "words": 13
+  },
+  {
+   "sentence": "A tribunal blamed the National Coal Board for extreme negligence: a terrifying tale of bungling ineptitude.",
+   "start": 45.16,
+   "end": 50.487,
+   "duration": 5.327,
+   "words": 16
+  },
+  {
+   "sentence": "After a long fight, the remaining tips were removed, and new law required spoil tips to be inspected.",
+   "start": 50.919,
+   "end": 55.307,
+   "duration": 4.388,
+   "words": 18
+  },
+  {
+   "sentence": "Today, a memorial garden stands where the school stood, with flowers, quiet paths, and one hundred and forty-four names remembered.",
+   "start": 55.699,
+   "end": 61.489,
+   "duration": 5.79,
+   "words": 20
+  },
+  {
+   "sentence": "Aberfan's lesson is simple and solemn: warnings must be heard before a hill begins to move.",
+   "start": 61.938,
+   "end": 66.861,
+   "duration": 4.923,
+   "words": 16
+  }
+ ]
+}
